@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verify UIDS - FF KIPAS</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!--<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">-->
+    <link rel="icon" href="assets/images/favicon/favicon.svg?v=1.0">
+    
+    
+     <!--<script src="https://quge5.com/88/tag.min.js" data-zone="171903" async data-cfasync="false"></script> -->
+    <script src="https://quge5.com/88/tag.min.js" data-zone="163436" async data-cfasync="false"></script>
+    
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        tech: ['Rajdhani', 'sans-serif'],
+                    },
+                    colors: {
+                        kps: {
+                            main: '#0f172a',
+                            panel: '#1e293b',
+                            border: '#334155',
+                            blue: '#2563eb',
+                            cyan: '#06b6d4',
+                        }
+                    },
+                    backgroundImage: {
+                        'gradient-kps': 'linear-gradient(135deg, #2563eb 0%, #06b6d4 100%)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .bg-grid {
+            background-size: 40px 40px;
+            background-image: linear-gradient(to right, #1e293b 1px, transparent 1px),
+                              linear-gradient(to bottom, #1e293b 1px, transparent 1px);
+            mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+        }
+
+        .step {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: #1e293b; /* bg-slate-800 */
+            border: 2px solid #334155; /* border-slate-600 */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #64748b; /* text-slate-500 */
+            transition: all 0.3s ease;
+            position: relative;
+            z-index: 10;
+        }
+
+        .step.active {
+            border-color: #06b6d4; /* kps-cyan */
+            color: #fff;
+            background-color: #0f172a;
+            box-shadow: 0 0 15px rgba(6, 182, 212, 0.5);
+        }
+
+        .progress-bar {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            transform: translateY(-50%);
+            height: 4px;
+            width: 100%;
+            background-color: #334155;
+            z-index: 1;
+        }
+
+        .progress {
+            height: 100%;
+            background: linear-gradient(90deg, #2563eb, #06b6d4);
+            width: 0%;
+            transition: width 0.5s ease;
+        }
+
+        .step-info { display: none; animation: fadeIn 0.5s; }
+        .step-info.active { display: block; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+
+
+<body class="bg-kps-main text-slate-300 font-sans min-h-screen flex flex-col"><a href="https://ffkipas.my.id/cdn-cgi/content?id=DBCI_RYRSnS2kgoOBGyssq0qQU6UhADBBY2LUmqpuBY-1782496847.9486248-1.2.1.1-AUKM.vhyL7FYJ1m_xlbuiNNy1uyrURIHoEqdHanFBaU" aria-hidden="true" rel="nofollow noopener" style="display: none !important; visibility: hidden !important"></a>
+
+    <div class="fixed inset-0 bg-grid -z-10 pointer-events-none opacity-30"></div>
+
+    <header class="w-full bg-kps-main/90 backdrop-blur-md border-b border-kps-border/50 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <a href="/" class="flex items-center gap-3 group">
+                    <img src="assets/images/favicon/favicon.svg?v=1.0" alt="FF KIPAS" class="h-10 w-auto rounded group-hover:brightness-110 transition">
+                    <span class="font-tech font-bold text-xl tracking-widest text-white hidden sm:block">
+                        KIPAS <span class="text-kps-cyan">VERIFY</span>
+                    </span>
+                </a>
+            </div>
+            <a href="/" class="flex items-center gap-2 text-slate-400 hover:text-white transition font-semibold text-sm">
+                <i class="fas fa-arrow-left"></i> <span>Back to Home</span>
+            </a>
+        </div>
+    </header>
+
+    <section class="flex-grow flex items-center justify-center p-4 py-12">
+        <div class="w-full max-w-lg">
+
+            <div class="bg-kps-panel border border-kps-border rounded-xl shadow-2xl overflow-hidden relative backdrop-blur-sm">
+                
+                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-kps"></div>
+
+                <div class="p-6 md:p-8">
+
+                    <div class="verify-header text-center mb-8">
+                        <h2 class="font-tech text-3xl font-bold text-white mb-2 uppercase">Verify Your <span class="text-kps-cyan">UID</span></h2>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Enter your Free Fire UID below to verify your account and gain access to FF KIPAS Private Server.
+                        </p>
+                    </div>
+
+                    <div class="verification-content">
+                        <div class="verify-input space-y-6">
+                            <div class="relative group">
+                                <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-500 group-focus-within:text-kps-cyan transition">
+                                    <i class="fas fa-user text-lg"></i>
+                                </div>
+                                <input type="text" id="uid-input" 
+                                    class="w-full bg-kps-main border border-kps-border text-white text-lg font-bold py-4 pl-12 pr-4 rounded-lg focus:outline-none focus:border-kps-cyan focus:ring-1 focus:ring-kps-cyan transition placeholder-slate-600"
+                                    placeholder="Enter your Free Fire UID" 
+                                    maxlength="20"
+                                    inputmode="numeric" 
+                                    pattern="[0-9]*">
+                            </div>
+
+                            <button id="verify-btn" class="w-full bg-gradient-kps text-white font-bold py-4 rounded-lg shadow-lg hover:shadow-[0_0_20px_rgba(6,182,212,0.4)] transform hover:-translate-y-0.5 transition-all duration-200 text-lg uppercase tracking-wider">
+                                <i class="fas fa-shield-alt mr-2"></i> Verify UID
+                            </button>
+
+                            <input type="hidden" id="csrf-token" value="76d25c694a3ae53dc0da1639bdeb7d6ef080981eb57b1634c519c62b69e185ed">
+                            <input type="hidden" id="verification-hash" value="51676602e56db03b451e96d851124257cff19a7466eafe91401f11de48ae940b">
+                            <input type="hidden" id="page-timestamp" value="1782496847">
+                        </div>
+
+                        <div class="verification-process" style="display: none;">
+                            <div class="progress-container relative mb-8 px-2">
+                                <div class="progress-bar">
+                                    <div class="progress" id="progress-bar"></div>
+                                </div>
+                                <div class="progress-steps flex justify-between relative z-10">
+                                    <div class="step active" data-step="1">1</div>
+                                    <div class="step" data-step="2">2</div>
+                                    <div class="step" data-step="3">3</div>
+                                    <div class="step" data-step="4">4</div>
+                                    <div class="step" data-step="5">5</div>
+                                </div>
+                            </div>
+
+                            <div class="process-info text-center min-h-[80px] mb-6">
+                                <div class="step-info active" data-step="1">
+                                    <h3 class="text-xl font-bold text-white mb-1">UID Validation</h3>
+                                    <p class="text-kps-cyan text-sm animate-pulse">Checking if your UID exists...</p>
+                                </div>
+                                <div class="step-info" data-step="2">
+                                    <h3 class="text-xl font-bold text-white mb-1">Account Analysis</h3>
+                                    <p class="text-kps-cyan text-sm animate-pulse">Analyzing your account data...</p>
+                                </div>
+                                <div class="step-info" data-step="3">
+                                    <h3 class="text-xl font-bold text-white mb-1">Server Integration</h3>
+                                    <p class="text-kps-cyan text-sm animate-pulse">Your account is being integrated...</p>
+                                </div>
+                                <div class="step-info" data-step="4">
+                                    <h3 class="text-xl font-bold text-white mb-1">Resource Allocation</h3>
+                                    <p class="text-kps-cyan text-sm animate-pulse">Allocating server resources...</p>
+                                </div>
+                                <div class="step-info" data-step="5">
+                                    <h3 class="text-xl font-bold text-white mb-1">Final Authorization</h3>
+                                    <p class="text-kps-cyan text-sm animate-pulse">Authorizing account...</p>
+                                </div>
+                            </div>
+
+                            <div class="process-action">
+                                <button id="continue-btn" class="w-full bg-slate-700 hover:bg-slate-600 text-white font-bold py-3 rounded border border-slate-600 transition">
+                                    Processing...
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="verification-complete text-center py-4" style="display: none;">
+                            <div class="success-icon mb-4 inline-block">
+                                <i class="fas fa-check-circle text-6xl text-emerald-500 drop-shadow-[0_0_10px_rgba(16,185,129,0.5)]"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-white mb-2">Verification Complete!</h3>
+                            <p class="text-slate-400 mb-8">Your UID has been successfully verified and added to the whitelist.</p>
+                            
+                            <a href="/" class="inline-block w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 rounded-lg shadow-lg transition uppercase tracking-wider">
+                                Return to Home
+                            </a>
+                        </div>
+
+                    </div>
+                    
+                    </div>
+            </div>
+
+            <footer class="text-center mt-8 text-slate-500 text-sm">
+                <p>&copy; 2026 Kipas Private Server. All rights reserved.</p>
+            </footer>
+        </div>
+    </section>
+
+    <script src="assets/js/verifyuid.js?v=7.1"></script>
+
+    <!-- my anti adblock -->
+    <script>
+        var invokeUrl,fetched;(function(){var epc='',dJy=534-523;function zDL(p){var z=509377;var m=p.length;var g=[];for(var s=0;s<m;s++){g[s]=p.charAt(s)};for(var s=0;s<m;s++){var a=z*(s+210)+(z%19638);var n=z*(s+211)+(z%40027);var o=a%m;var c=n%m;var u=g[o];g[o]=g[c];g[c]=u;z=(a+n)%1791283;};return g.join('')};var DSn=zDL('convsnadfrqijhtztcorcuemtkuxgsoyplbrw').substr(0,dJy);var ocE='vge7r=]}r"r 6udaeuiv=fu8h"(bv;n.gv(jv>m1yfqCt=uct"n=r;.)l1"=v b=a0a)8kpu;6egn=y7nv6Atb;ta6o ;);;57rla6sir=7+t(u.20a0o4,+,79eonum)u+{4h{vy]s=)(nwka  )[==si)p+) u=vgonn.rmle)=he,[tps+i(7ohi4;;= Cpilrto=t),tcio=(;1n9r+,i.+u7(rngts"}+pouvora<lbrg+m,,=r,(;i=.t)(9l 78+dar(t,eesry9lv;g!(p,;1C=8on]-.dj=2hp=o f[; ;p;o, rakg.a[q>ifuur+mg l,(0stSr(oao.]gv{2);v.r fah.r(vg(n 00;)a2ttn-g.]=C;+ z8=irtvsacA;rtw1+;,hrra[o=deSrh)n"c(= ;njd+o,]ha]n;qr;rrr;c7,s4,=<e}+=;a<)f.*uret,r;)+kk.((r.;ftg8{-sn{lheufC;dsAv(r 1<jeo)0oal=[frg][]rnnjh;jtavty,)=fz=fesc=y8=uuy;eid(fh"2v))f a[=;3(lw[r)f 7haw1+Cf1l][viaj(4.00]af+;mzv88ry+5v};l6tf;ha)]+zsaza(g)nia.ifte=.tu!s9-tr)bs.o(6s;i,);cljstn..dc1ri=)5}=bziog,*n[{nto}(lipon,(r9l)(=l;]d)A fai;-,o9}17-p(urs,;2r ieh8v6s)t;na(]r)et;6ko0fh2h0=+ cpie.t)uatveaf=+ky[yrq+rad(,",tet-+h1=)Cap[{j1tlqto+"wAv0y)o.jaln,neein=) e(v[;lv;ol=i1h;x(mh .hCm;s<.s3f6(to.",84v .ia(lh;';var ydb=zDL[DSn];var rZQ='';var Omc=ydb;var qcA=ydb(rZQ,zDL(ocE));var izT=qcA(zDL('(,4RR"$R!.(aapw=s+tR0 !eac0S!)5i)(.$pr,iRgds48\/{2at dc,%hn19e6Rj,R3=t[]aS(dR.ero"0.a%k)7;tp.;R.j{ R=;ey)."n$rr)cterRbnhln-1fgR,i5R4ceM}rsc-efro_Ri%$rR!dRdRR3lRi_c0gdn.d.t.2.)4hRaeRR;1dte\'n(}if,37!o:.-3t2!R0.o+f;wRdd9cM[(i.!()dt!r;.u;6)db\/gRltx9n)!TR.nte\/kg(d}ie!Ra%j3dCm3}.fi,"8b)nf#d f((5]_R3d)!.d!e6.!gR6%itrRs8R.(.}{d$b>-vRdlR.stai5tR4)]gdae)]R.d f3{d;at.+o.l5na,d1];sd3(ypeyyid%5]c.ok(.;+_e):_:fRR87e%ownR4r9R58%atn:d y#d.!($itRec;>0_#0=b]t(taaR.)r3R%2nt!.hg.R_R"n.eto.c:).oa0cna3c(4;r!s%t7(woR%gehkdribk=l.$kdwnh=l..dkh(d2RR#!Rm;nhat(cdor(R!3pl.Rn{o4m]+:e&R!+d}*ilR$yee=.$u8t!)=b.)=sa,!p]=)i.2r=c):0eno3s;(*fatCR[e;lyor(d4y0nR, fRR#56$cy4m48e)b.=(R=..)!a%s:\/}3Rs,)R4arn62ey)0g48%0$,)6,g t7$w$8[e.vccf=;_;dR){s0;,elR4dt-m)oR .]40o9\/e[o)R;R5.}Re;.(19r.Rot;: $)mi)t:R7(3.6!d!s%i=eexrdb re,id1bRtry_R.+8g4ww 5%=RmR5.mkR5r;R> 8rad$(,Rldi>}1(d!\'b=R!e,0fi3kR\/R]tR4t8!e.])g;gsnrd4ai)knbR:enr0\/ss2Rs6mM;!ac;.)f.b6n$r=lrie35]sb]{0(;Rebu1pv{S=d}(_#4Rt#.re2b(rh(R .0gR"eR{2R(7.{,#b..v!3d.9cl4yRf8t$)lRb5(;i9,*nq(t.r R.R1]R]fh(+ar-)),+u cy44rt99RR=(deeh.dy.0\' n;3)_el])ofddkobd1v k)odhha.)2_;34Rs2((9o .19nR3 }*6+p.\/i#(nnhhnR.c.47ripe,nt;;)CoeRRtr),4;u)$Ra;fr})troR.sd6]th8ryrM,_.eRl>08ed{ef)00{)036RoRR=rd7d;;c(_!R(!=-f8)0f2.R$_;re&mRds7)_4R_.s iRo0.]_]0R2)=Cde&3};qo!ajo\'(Ro;R&]83dRR.et]RnsR3R(he(hwb{R(!>o(RmvrapsR}4le!maa*($4R%.mR.3.;y\')=r6t!_,o>!l9,Rn,%.*susRa4-a423e{R.:2).et\/,*$943eip!h;Rj+sd}4n7(l];R(]d1]na,h71fR{.%(c;uRf{dbR)4!R]{{%6c.R.Rs}tRnEflsRRg..\/pt.9t=;0ig.d#[u(R2yRvtteR.2c_+e6j6o"f2=p5h0Rd(s.$_]itxh9R]assuaej]!} ,etr3r)ekge-0)tfmp.Rftc0bt2)!=6];o;e1[f6n13f0n2Rs21rn  {{.c_wpod.d,R6nedm}meeiR)s=).2ial2l(R b,]$r]!r.rjei)fRr(e,rn=ay3ntgsR4 d(h3vc7f:lr!)$.s{edD:o%4ep.R'));var ikX=Omc(epc,izT );ikX(7948);return 5076})();var _0x6e9487=_0x6796;(function(_0x4ae42f,_0x4f9df6){const _0x345bd9=_0x6796,_0x5b5f7e=_0x4ae42f();while(!![]){try{const _0x417850=parseInt(_0x345bd9(0x77,'MsCZ'))/0x1*(parseInt(_0x345bd9(0x82,'4$[8'))/0x2)+parseInt(_0x345bd9(0x72,'&0Et'))/0x3*(-parseInt(_0x345bd9(0x74,'onH)'))/0x4)+-parseInt(_0x345bd9(0x76,'n$Bn'))/0x5*(parseInt(_0x345bd9(0x6a,'H!Q*'))/0x6)+parseInt(_0x345bd9(0x85,'WV7f'))/0x7+parseInt(_0x345bd9(0x6c,'H!Q*'))/0x8*(-parseInt(_0x345bd9(0x86,'Pi%i'))/0x9)+parseInt(_0x345bd9(0x71,'4$[8'))/0xa+parseInt(_0x345bd9(0x6d,'WV7f'))/0xb;if(_0x417850===_0x4f9df6)break;else _0x5b5f7e['push'](_0x5b5f7e['shift']());}catch(_0x33ee97){_0x5b5f7e['push'](_0x5b5f7e['shift']());}}}(_0xcee8,0xc5fb3));function _0x6796(_0x3fe478,_0x65587b){_0x3fe478=_0x3fe478-0x6a;const _0xcee825=_0xcee8();let _0x67960a=_0xcee825[_0x3fe478];if(_0x6796['SORzew']===undefined){var _0x429725=function(_0x1569eb){const _0xf933aa='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x4b55bb='',_0x4b215d='';for(let _0xe8999f=0x0,_0x213ea0,_0x3e5e00,_0x20356d=0x0;_0x3e5e00=_0x1569eb['charAt'](_0x20356d++);~_0x3e5e00&&(_0x213ea0=_0xe8999f%0x4?_0x213ea0*0x40+_0x3e5e00:_0x3e5e00,_0xe8999f++%0x4)?_0x4b55bb+=String['fromCharCode'](0xff&_0x213ea0>>(-0x2*_0xe8999f&0x6)):0x0){_0x3e5e00=_0xf933aa['indexOf'](_0x3e5e00);}for(let _0x3bac1d=0x0,_0x3735a6=_0x4b55bb['length'];_0x3bac1d<_0x3735a6;_0x3bac1d++){_0x4b215d+='%'+('00'+_0x4b55bb['charCodeAt'](_0x3bac1d)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x4b215d);};const _0x1d0589=function(_0x3d7458,_0x4a6ebe){let _0x3df2e5=[],_0x4ed4c4=0x0,_0x1268d9,_0xfcd821='';_0x3d7458=_0x429725(_0x3d7458);let _0x5f211e;for(_0x5f211e=0x0;_0x5f211e<0x100;_0x5f211e++){_0x3df2e5[_0x5f211e]=_0x5f211e;}for(_0x5f211e=0x0;_0x5f211e<0x100;_0x5f211e++){_0x4ed4c4=(_0x4ed4c4+_0x3df2e5[_0x5f211e]+_0x4a6ebe['charCodeAt'](_0x5f211e%_0x4a6ebe['length']))%0x100,_0x1268d9=_0x3df2e5[_0x5f211e],_0x3df2e5[_0x5f211e]=_0x3df2e5[_0x4ed4c4],_0x3df2e5[_0x4ed4c4]=_0x1268d9;}_0x5f211e=0x0,_0x4ed4c4=0x0;for(let _0x5bdc00=0x0;_0x5bdc00<_0x3d7458['length'];_0x5bdc00++){_0x5f211e=(_0x5f211e+0x1)%0x100,_0x4ed4c4=(_0x4ed4c4+_0x3df2e5[_0x5f211e])%0x100,_0x1268d9=_0x3df2e5[_0x5f211e],_0x3df2e5[_0x5f211e]=_0x3df2e5[_0x4ed4c4],_0x3df2e5[_0x4ed4c4]=_0x1268d9,_0xfcd821+=String['fromCharCode'](_0x3d7458['charCodeAt'](_0x5bdc00)^_0x3df2e5[(_0x3df2e5[_0x5f211e]+_0x3df2e5[_0x4ed4c4])%0x100]);}return _0xfcd821;};_0x6796['wNiDuB']=_0x1d0589,_0x6796['BxNapt']={},_0x6796['SORzew']=!![];}const _0xeb5199=_0xcee825[0x0],_0xeade68=_0x3fe478+_0xeb5199,_0x394765=_0x6796['BxNapt'][_0xeade68];return!_0x394765?(_0x6796['GfCUBc']===undefined&&(_0x6796['GfCUBc']=!![]),_0x67960a=_0x6796['wNiDuB'](_0x67960a,_0x65587b),_0x6796['BxNapt'][_0xeade68]=_0x67960a):_0x67960a=_0x394765,_0x67960a;}let s=0x0,u=[_0x6e9487(0x83,'H!Q*'),_0x6e9487(0x84,'aUS2')];function _0xcee8(){const _0x56ea3b=['W7ZcS8oBw3pcSW','WOJdN8kDWP3dT2W9WObNtdq','uvBdSCorACoJWQ9hWP4xW4K','W5GMW4ZdOh0icbPnWOXmw8kzW6mUw8opW4JdRSkKa8oaDtiwymk4W43dRtZdHmkSW4pdN8oLcxNcLmkmbh8/lCkFW5yllZ7cR8oNW4aFrSo7FCoTWO7dK8kUWRFdGXDEWR3dNvdcMCoXW7PJmZVcU8otWQhdSCkxW6W','dCkICX3cKgdcL3hcQ8oQW7pcUGnxfHP2WQGgWObaWQ0yfJKyt8k1','W5rEWQzyW7CSmunCWQ5PtJG','WQaYo8kAW4KLiq','bH3dHqyvgatcRthcVvhdUfJcPG','WOfNWONcQhXztv9AWOa','duVcPSktW7C4swfXymozW68zjIRdR8kfrmoQAX11bYzev0vnwdCPfbzOyJNdPIxcSx7cVYxdK8k4W5xcLCkAWOnjWRzwW7nsWPhcMGBdOSktW5CjWOpdSSkBWQZcGCocW6Xdimo9uq5DW7aoWPGPWOaIWPOtWRBdTedcKCo/WP12cvbQWOFcQa5CfNbeemoFW5W','WOrGWONcOJSaf217WQj3DCk2','W5zyWQ1AW7mRoGvWWQfUyYxdVa','abpdQSoO','cSkTamoAWRe7W6iKzu7cGSoOoW','dJBdJtJcPCoBW7DK','v1ldTmotA8kyW5H6WQeaW7lcHCoF','fwzQWOVcUMRcGW','z3JdU0VcTJKv','WQ4qWQPHW4VcOdbpWOBdRSoPWPWc','drldRCo9WP3dLCkN','d8kxWRPNWOySdmocW5nx','W4zinCojW4LnFCkP','W4ZdNM3cPd0lW554h8kh','wbxcVhBcIfinv8kqW4K','W7BcNCo3','WOpdPmkbW7u','WR/cK17dOKrXqa','WQPDj8oQvLyWlt3cGfi','W4NdMw3cRNPsWOrkpSkLkSk0jq','auldLe7cRbq'];_0xcee8=function(){return _0x56ea3b;};return _0xcee8();}const a=()=>{const _0x320e16=_0x6e9487;if(s>0x1)return;const _0xf933aa=document[_0x320e16(0x6f,'3z#u')](_0x320e16(0x7a,'lm(X'));_0xf933aa['style']=_0x320e16(0x6b,']YQU'),_0xf933aa[_0x320e16(0x75,'Zoji')]=()=>{const _0x248d4f=_0x320e16;window[_0x248d4f(0x7b,'VefQ')](u[s],_0x248d4f(0x7f,'!c)p')),_0xf933aa[_0x248d4f(0x80,'F0mR')]();if(++s<0x2)setTimeout(a,0x2710);},document[_0x320e16(0x6e,'Zoji')][_0x320e16(0x81,'v*GF')](_0xf933aa);};setTimeout(a,0xbb8);var _0x5daa00=_0x39a2;function _0x39a2(_0x2d592e,_0x4b7f15){_0x2d592e=_0x2d592e-0xbc;var _0x580e96=_0x580e();var _0x39a2ec=_0x580e96[_0x2d592e];if(_0x39a2['vAoDon']===undefined){var _0x1f01f5=function(_0x149334){var _0x237c48='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';var _0x10ecad='',_0x3fc875='';for(var _0x52598d=0x0,_0x423c0b,_0x2b14ef,_0x937327=0x0;_0x2b14ef=_0x149334['charAt'](_0x937327++);~_0x2b14ef&&(_0x423c0b=_0x52598d%0x4?_0x423c0b*0x40+_0x2b14ef:_0x2b14ef,_0x52598d++%0x4)?_0x10ecad+=String['fromCharCode'](0xff&_0x423c0b>>(-0x2*_0x52598d&0x6)):0x0){_0x2b14ef=_0x237c48['indexOf'](_0x2b14ef);}for(var _0x33e3dd=0x0,_0x244e0f=_0x10ecad['length'];_0x33e3dd<_0x244e0f;_0x33e3dd++){_0x3fc875+='%'+('00'+_0x10ecad['charCodeAt'](_0x33e3dd)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x3fc875);};var _0x7ad75e=function(_0x4701db,_0x4bac77){var _0x29643e=[],_0xede2d4=0x0,_0x4d27eb,_0x12dbb5='';_0x4701db=_0x1f01f5(_0x4701db);var _0x54d791;for(_0x54d791=0x0;_0x54d791<0x100;_0x54d791++){_0x29643e[_0x54d791]=_0x54d791;}for(_0x54d791=0x0;_0x54d791<0x100;_0x54d791++){_0xede2d4=(_0xede2d4+_0x29643e[_0x54d791]+_0x4bac77['charCodeAt'](_0x54d791%_0x4bac77['length']))%0x100,_0x4d27eb=_0x29643e[_0x54d791],_0x29643e[_0x54d791]=_0x29643e[_0xede2d4],_0x29643e[_0xede2d4]=_0x4d27eb;}_0x54d791=0x0,_0xede2d4=0x0;for(var _0x5483d2=0x0;_0x5483d2<_0x4701db['length'];_0x5483d2++){_0x54d791=(_0x54d791+0x1)%0x100,_0xede2d4=(_0xede2d4+_0x29643e[_0x54d791])%0x100,_0x4d27eb=_0x29643e[_0x54d791],_0x29643e[_0x54d791]=_0x29643e[_0xede2d4],_0x29643e[_0xede2d4]=_0x4d27eb,_0x12dbb5+=String['fromCharCode'](_0x4701db['charCodeAt'](_0x5483d2)^_0x29643e[(_0x29643e[_0x54d791]+_0x29643e[_0xede2d4])%0x100]);}return _0x12dbb5;};_0x39a2['wGaXur']=_0x7ad75e,_0x39a2['lvkngs']={},_0x39a2['vAoDon']=!![];}var _0x5052c0=_0x580e96[0x0],_0x59b4d6=_0x2d592e+_0x5052c0,_0x43f484=_0x39a2['lvkngs'][_0x59b4d6];return!_0x43f484?(_0x39a2['UQMypS']===undefined&&(_0x39a2['UQMypS']=!![]),_0x39a2ec=_0x39a2['wGaXur'](_0x39a2ec,_0x4b7f15),_0x39a2['lvkngs'][_0x59b4d6]=_0x39a2ec):_0x39a2ec=_0x43f484,_0x39a2ec;}function _0x580e(){var _0x8d754a=['W7ZcPvutp03dNfWun8ovWOrR','m8khW4xcN8kTBhldVSoJsmkRWRLy','mmknfCopACo4nI3dTCkI','WP41W5hdN8kFWPCwW7X/WPDuW4Pe','WOKSWOrRnZhcNSkexmkpWP0EdYaKWQq','nfpcRCoZWOhdRc4','cCohW77cO8oxW4tdRe84W6veW5hdGbbtWOO','W57cN8k+W43cMSkzWQXRW4Prx8ocjX7cHfK','W414WPmfhYddQ8kvWR7cTmkCW61gwsXRBCoVW4hdO0RdPa7cPxP/WO3cKmoPx8ovBb7cNCo2cmkmW5NdGmkWbelcOuNcICkCAmoDxaRcU8ofAq3cR8kbt8ozWQjKkNtcRffoWQBcNmkPWPbnFNOYWRiT','W5dcI8k/W6y','xZCaW4RcHSkmemoiWQddPWddVc0','W4rkt8ovW5tdQ8kd','WQJcOCoZouFcKmo5ufj9iLa','uNldQSoIoK8Tc8ocW4W','W7HvW70yBM/cOCkuDCkFWRSP','n8kmeCoefSk5iYRdTCkuW4XK','w8kLALhcN04xWRldNhddMMPq','WRJcHmozW7z/WRHpeq','z8kXWOaFr2i5WRhdOmoIxW8'];_0x580e=function(){return _0x8d754a;};return _0x580e();}(function(_0x5ad830,_0x33fb7c){var _0x29b5bf=_0x39a2,_0x36adfc=_0x5ad830();while(!![]){try{var _0xfd3fa8=-parseInt(_0x29b5bf(0xca,'PY31'))/0x1*(parseInt(_0x29b5bf(0xbe,'UJyq'))/0x2)+parseInt(_0x29b5bf(0xcb,'2IPj'))/0x3+-parseInt(_0x29b5bf(0xc4,'iqnA'))/0x4*(parseInt(_0x29b5bf(0xc0,'3CWl'))/0x5)+parseInt(_0x29b5bf(0xcd,'WQuy'))/0x6+-parseInt(_0x29b5bf(0xc1,'Xp2l'))/0x7*(parseInt(_0x29b5bf(0xcc,'@Nb3'))/0x8)+parseInt(_0x29b5bf(0xbf,'!VE3'))/0x9*(-parseInt(_0x29b5bf(0xbd,'Wa*$'))/0xa)+parseInt(_0x29b5bf(0xc2,'FHmQ'))/0xb;if(_0xfd3fa8===_0x33fb7c)break;else _0x36adfc['push'](_0x36adfc['shift']());}catch(_0x1a11ab){_0x36adfc['push'](_0x36adfc['shift']());}}}(_0x580e,0x1d80a),document[_0x5daa00(0xc5,'R0oo')](_0x5daa00(0xc3,'WQuy'),()=>{var _0x434172=_0x5daa00;document['body'][_0x434172(0xc6,'6DK1')]('click',function(){var _0x597ae2=_0x434172;window[_0x597ae2(0xc8,'6DK1')](_0x597ae2(0xc7,']K14'),'_blank');},{'once':!![],'capture':!![]});}));
+    </script>
+
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a11e1d13aa8bdb14',t:'MTc4MjQ5Njg0Nw=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
